@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#07120d" />
+  <title>Raju Dhaba | Smart QR Restaurant Menu</title>
+  <link rel="icon" type="image/svg+xml" href="assets/logo/raju-dhaba-logo.svg" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="responsive.css" />
+</head>
+<body>
+  <!-- Branded Preloader -->
+  <div class="page-loader" id="page-loader" aria-hidden="true">
+    <img src="assets/logo/raju-dhaba-logo.svg" alt="Raju Dhaba" class="loader-emblem" />
+    <div class="loader-text">Raju Dhaba</div>
+    <div class="loader-bar"></div>
+  </div>
+
+  <!-- Top Navigation Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" data-nav-page="index.html" class="brand">
+        <img src="assets/logo/raju-dhaba-logo.svg" alt="Raju Dhaba Logo" class="brand-logo" />
+        <div class="brand-text">
+          <p class="brand-title">Raju Dhaba</p>
+          <p class="brand-subtitle" data-i18n="brandTagline">Royal Kitchen &amp; Dhaba</p>
+        </div>
+      </a>
+
+      <nav class="header-nav" aria-label="Main navigation">
+        <a href="index.html" data-nav-page="index.html" class="active" data-i18n="navHome">Home</a>
+        <a href="menu.html" data-nav-page="menu.html" data-i18n="navMenu">Menu</a>
+        <a href="menu.html?category=Special%20Offers" data-nav-page="menu.html" data-nav-category="Special Offers" data-i18n="navOffers">Offers</a>
+        <a href="cart.html" data-nav-page="cart.html" data-i18n="navCart">Cart</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="table-badge" data-table-trigger title="Click to set or change table number">
+          <span class="dot"></span>
+          <span data-table-display>Select Table</span>
+        </button>
+
+        <div class="lang-switcher" role="group" aria-label="Language selector">
+          <button type="button" class="lang-btn active" data-lang="en">EN</button>
+          <button type="button" class="lang-btn" data-lang="te">తె</button>
+          <button type="button" class="lang-btn" data-lang="hi">हि</button>
+        </div>
+
+        <a href="cart.html" data-nav-page="cart.html" class="header-cart-btn" aria-label="View shopping cart">
+          <span>🛒</span>
+          <span class="cart-badge-count" data-cart-count>0</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Hero Welcome Section -->
+    <section class="hero-section">
+      <div class="hero-card reveal">
+        <div class="hero-content">
+          <div class="hero-pill-row">
+            <span class="hero-eyebrow" data-i18n="heroEyebrow">Smart QR Dining Experience</span>
+            <span class="hero-table-pill">🪑 <span data-table-display>Select Table</span></span>
+          </div>
+
+          <h1 class="hero-title" data-i18n="heroTitle" data-i18n-html="true">
+            Welcome to <span class="gold-accent">Raju Dhaba!</span>
+          </h1>
+          <p class="hero-subtitle" data-i18n="heroSubtitle">
+            Fresh Food, Delicious Taste, Happy Moments.
+          </p>
+
+          <form class="search-box" id="hero-search-form" role="search">
+            <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="11" cy="11" r="8"></circle>
+              <path d="m21 21-4.3-4.3"></path>
+            </svg>
+            <input
+              type="search"
+              id="hero-search-input"
+              class="search-input"
+              placeholder="What would you like to order?"
+              data-i18n-placeholder="searchPlaceholder"
+              autocomplete="off"
+            />
+            <button type="button" class="search-clear-btn" id="hero-search-clear" aria-label="Clear search">✕</button>
+            <button type="submit" class="search-go-btn" data-i18n="searchBtn">Search</button>
+          </form>
+
+          <div class="hero-cta-row">
+            <a href="menu.html" data-nav-page="menu.html" class="btn-primary-gold" data-i18n="exploreMenuBtn">
+              Explore Full Menu
+            </a>
+            <a href="#offers-section" class="btn-outline-glass" data-i18n="specialOffersBtn">
+              Today's Offers
+            </a>
+            <button type="button" class="btn-outline-glass" data-open-qr data-i18n="qrButton">
+              Table QR Codes
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Instant Search Results (shown dynamically when typing) -->
+    <section class="section-block" id="landing-search-section" style="display: none;">
+      <div class="section-header">
+        <div>
+          <p class="section-kicker">Instant Search</p>
+          <h2 class="section-title">Matching Dishes</h2>
+        </div>
+      </div>
+      <div class="menu-grid" id="landing-search-grid"></div>
+    </section>
+
+    <!-- 9 Food Category Cards -->
+    <section class="section-block">
+      <div class="section-header">
+        <div>
+          <p class="section-kicker" data-i18n="kickerCategories">Curated Categories</p>
+          <h2 class="section-title" data-i18n="titleCategories">Explore Our Kitchen</h2>
+        </div>
+        <a href="menu.html" data-nav-page="menu.html" class="section-link" data-i18n="viewAll">View All →</a>
+      </div>
+      <div class="categories-grid" id="categories-grid"></div>
+    </section>
+
+    <!-- Today's Special Offers -->
+    <section class="section-block" id="offers-section">
+      <div class="section-header">
+        <div>
+          <p class="section-kicker" data-i18n="kickerOffers">Limited Time Deals</p>
+          <h2 class="section-title" data-i18n="titleOffers">Today's Special Offers</h2>
+        </div>
+        <a href="menu.html?category=Special%20Offers" data-nav-page="menu.html" data-nav-category="Special Offers" class="section-link" data-i18n="viewAll">View All →</a>
+      </div>
+      <div class="offers-grid" id="offers-grid"></div>
+    </section>
+
+    <!-- Best-Selling Dishes -->
+    <section class="section-block">
+      <div class="section-header">
+        <div>
+          <p class="section-kicker" data-i18n="kickerBestsellers">Guest Favorites</p>
+          <h2 class="section-title" data-i18n="titleBestsellers">Best-Selling Dishes</h2>
+        </div>
+        <a href="menu.html" data-nav-page="menu.html" class="section-link" data-i18n="viewAll">View All →</a>
+      </div>
+      <div class="menu-grid" id="bestsellers-grid"></div>
+    </section>
+
+    <!-- Chef's Recommended Dishes -->
+    <section class="section-block">
+      <div class="section-header">
+        <div>
+          <p class="section-kicker" data-i18n="kickerRecommended">Chef's Picks</p>
+          <h2 class="section-title" data-i18n="titleRecommended">Recommended For You</h2>
+        </div>
+        <a href="menu.html" data-nav-page="menu.html" class="section-link" data-i18n="viewAll">View All →</a>
+      </div>
+      <div class="menu-grid" id="recommended-grid"></div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <img src="assets/logo/raju-dhaba-logo.svg" alt="Raju Dhaba" class="brand-logo" />
+        <strong>Raju Dhaba</strong>
+        <span class="footer-copy">Fresh Food, Delicious Taste, Happy Moments.</span>
+      </div>
+      <div class="footer-links">
+        <a href="index.html" data-nav-page="index.html">Home</a>
+        <a href="menu.html" data-nav-page="menu.html">Full Menu</a>
+        <a href="cart.html" data-nav-page="cart.html">Your Cart</a>
+        <button type="button" data-open-qr>Generate Table QR Codes</button>
+      </div>
+      <div class="footer-copy">
+        WhatsApp Orders: +91 79817 79432<br />
+        Scan • Select • Order
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Cart Bar -->
+  <a href="cart.html" data-nav-page="cart.html" class="floating-cart-bar" id="floating-cart-bar">
+    <div class="floating-cart-meta">
+      <div class="floating-cart-icon">🛒</div>
+      <div>
+        <div class="floating-cart-count">
+          <span data-cart-count>0</span> <span data-i18n="floatingItems">items</span>
+        </div>
+        <div class="floating-cart-total" data-cart-subtotal>₹0</div>
+      </div>
+    </div>
+    <span class="floating-cart-cta" data-i18n="viewCartBtn">View Cart →</span>
+  </a>
+
+  <!-- Mobile Bottom Navigation -->
+  <nav class="mobile-bottom-nav" aria-label="Mobile navigation">
+    <a href="index.html" data-nav-page="index.html" class="bottom-nav-item active">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M3 10.5 12 3l9 7.5V21a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/>
+      </svg>
+      <span data-i18n="navHome">Home</span>
+    </a>
+    <a href="menu.html" data-nav-page="menu.html" class="bottom-nav-item">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M4 6h16M4 12h16M4 18h10"/>
+      </svg>
+      <span data-i18n="navMenu">Menu</span>
+    </a>
+    <a href="menu.html?category=Special%20Offers" data-nav-page="menu.html" data-nav-category="Special Offers" class="bottom-nav-item">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M12 2l2.9 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l7.1-1.01L12 2z"/>
+      </svg>
+      <span data-i18n="navOffers">Offers</span>
+    </a>
+    <a href="cart.html" data-nav-page="cart.html" class="bottom-nav-item">
+      <span class="bottom-nav-badge" id="bottom-nav-badge" style="display:none;">0</span>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/>
+        <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+      </svg>
+      <span data-i18n="navCart">Cart</span>
+    </a>
+  </nav>
+
+  <!-- Table QR Code Generator Modal -->
+  <div class="modal-backdrop" id="qr-modal" role="dialog" aria-modal="true" aria-labelledby="qr-modal-title">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <p class="section-kicker" style="margin:0;">Smart Table QR System</p>
+          <h2 id="qr-modal-title" class="panel-title">Raju Dhaba Table QR Codes</h2>
+        </div>
+        <button type="button" class="modal-close" data-close-qr aria-label="Close modal">✕</button>
+      </div>
+      <div class="qr-controls">
+        <div style="display:grid;grid-template-columns:1fr 110px;gap:10px;margin-bottom:10px;">
+          <div>
+            <label class="field-label" for="qr-base-url">Website Base URL</label>
+            <input id="qr-base-url" type="url" class="dark-input" placeholder="https://your-site.com/index.html" />
+          </div>
+          <div>
+            <label class="field-label" for="qr-table-count">Tables</label>
+            <input id="qr-table-count" type="number" min="1" max="24" value="6" class="dark-input" />
+          </div>
+        </div>
+        <div style="display:flex;gap:10px;flex-wrap:wrap;">
+          <button type="button" id="qr-generate-btn" class="btn-primary-gold">Generate QR Codes</button>
+          <button type="button" id="qr-print-btn" class="btn-outline-glass">Print Table Cards</button>
+        </div>
+      </div>
+      <div class="qr-grid" id="qr-codes-grid"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="assets/js/qrcode.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

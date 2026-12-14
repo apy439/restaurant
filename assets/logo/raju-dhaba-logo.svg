@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="120" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0f2d1f"/>
+      <stop offset="100%" stop-color="#06120c"/>
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="15" y1="15" x2="105" y2="105" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f6dc8d"/>
+      <stop offset="50%" stop-color="#d4af37"/>
+      <stop offset="100%" stop-color="#a88022"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="112" height="112" rx="28" fill="url(#bgGrad)" stroke="url(#goldGrad)" stroke-width="2.5"/>
+  <rect x="12" y="12" width="96" height="96" rx="22" stroke="url(#goldGrad)" stroke-opacity="0.32" stroke-width="1"/>
+  <!-- Crown / Dhaba Flame Accent -->
+  <path d="M60 22C63 29 69 32 72 32C69 36 65 39 60 39C55 39 51 36 48 32C51 32 57 29 60 22Z" fill="url(#goldGrad)"/>
+  <circle cx="60" cy="20" r="2.2" fill="#f6dc8d"/>
+  <!-- Monogram RD -->
+  <text x="60" y="75" text-anchor="middle" font-family="Georgia, 'Playfair Display', serif" font-size="38" font-weight="700" letter-spacing="2" fill="url(#goldGrad)">RD</text>
+  <!-- Bottom ornamental line -->
+  <path d="M32 88H88" stroke="url(#goldGrad)" stroke-width="1.2" stroke-opacity="0.7" stroke-linecap="round"/>
+  <circle cx="60" cy="88" r="2.5" fill="#10b981" stroke="#f6dc8d" stroke-width="1"/>
+</svg>
