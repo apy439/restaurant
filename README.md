@@ -1,55 +1,128 @@
-# Raju Dhaba — Smart QR Code Restaurant Ordering System
+🍽️ Raju Dhaba – Smart QR Code Restaurant Ordering System
 
-A luxury dark-emerald & gold restaurant QR ordering web application for **Raju Dhaba**, designed mobile-first for Android & desktop screens and integrated with direct **WhatsApp** table ordering (`+91 79817 79432`).
+A modern, responsive restaurant digital menu and food ordering website that allows customers to scan a QR code, explore the menu, select food items, add them to their cart, and place orders directly through WhatsApp.
 
-## Project Structure
+🌐 Live Website: https://apy439.github.io/restaurant/
 
-```text
-raju-dhaba/
-├── index.html          # Welcome landing page, search, categories, offers & bestsellers
-├── menu.html           # Full interactive menu with category tabs, search & Veg/Non-Veg filter
-├── cart.html           # Shopping cart, table input, live message preview & WhatsApp checkout
-├── style.css           # Dark emerald & gold theme, typography, cards, animations & modals
-├── responsive.css      # Mobile-first breakpoints (Android, tablet, desktop & print QR cards)
-├── script.js           # Shared state, menu catalog, i18n (EN/TE/HI), localStorage cart & QR generator
-├── menu.js             # Menu page filtering, category selection & search controller
-├── cart.js             # Cart page quantity controls, bill calculation & WhatsApp checkout
-├── assets/
-│   ├── images/         # High-resolution dish & hero photography
-│   ├── logo/           # Raju Dhaba SVG crest logo
-│   ├── icons/          # Veg, Non-Veg & WhatsApp SVG icons
-│   └── js/             # Bundled QRCode.js generator for offline/online table QR cards
-└── README.md
-```
+---
 
-## Key Features
+📌 Project Overview
 
-- **Premium Dark Green & Gold UI**: Inspired by modern luxury digital QR dining systems with smooth transitions, loading screen, and mobile bottom navigation.
-- **9 Food Categories**: Special Offers, Starters, Vegetarian, Non-Vegetarian, Rice & Biryani, Main Course, Breads, Beverages, and Desserts.
-- **Multilingual Support**: Instant switching between **English**, **Telugu (తెలుగు)**, and **Hindi (हिंदी)** persisted across pages.
-- **Persistent Cart (`localStorage`)**: Add items, adjust quantities (`−` / `+`), remove items, or clear cart — preserved on refresh and across `index.html`, `menu.html`, and `cart.html`.
-- **Smart Table QR System**:
-  - Automatically detects `?table=1`, `?table=2`, `?table=3`, etc. from the scanned URL and carries it across every page.
-  - Includes a built-in **Table QR Code Generator** (click **Table QR Codes** in the hero or footer) to generate, download PNGs, and print QR cards for every table.
-- **Direct WhatsApp Ordering (`7981779432`)**: Formats the itemized order, quantities, prices, total amount, and table number into a clean WhatsApp message ready to send.
+Raju Dhaba is a QR Code Based Restaurant Ordering System designed to make restaurant food ordering simple, fast, and convenient.
 
-## How to Run in VS Code
+Customers can scan the QR code available on their restaurant table and access the digital menu using their smartphones. They can browse food categories, view prices, select dishes, manage their cart, and send their orders directly to the restaurant through WhatsApp.
 
-1. Open the project folder (`raju_dhaba_menu`) in **Visual Studio Code**.
-2. Install the **Live Server** extension (`ritwickdey.LiveServer`) from the VS Code Extensions panel.
-3. Right-click `index.html` and choose **Open with Live Server** (or click **Go Live** in the bottom status bar).
-4. Test table QR detection by visiting:
-   - `http://127.0.0.1:5500/index.html?table=1`
-   - `http://127.0.0.1:5500/index.html?table=5`
+🎯 Objectives
 
-## How to Deploy Online
+- Make restaurant ordering easier and faster.
+- Reduce the use of printed menus.
+- Provide a digital food menu.
+- Allow customers to order using WhatsApp.
+- Improve the restaurant customer experience.
+- Support table-based QR code ordering.
 
-### Option 1: Netlify Drop (Fastest — Free)
-1. Go to [app.netlify.com/drop](https://app.netlify.com/drop).
-2. Drag and drop the entire `raju_dhaba_menu` folder onto the page.
-3. Netlify instantly gives you a live HTTPS URL (e.g., `https://raju-dhaba.netlify.app`).
+✨ Features
 
-### Option 2: Vercel or GitHub Pages
-1. Push the folder contents to a GitHub repository.
-2. Either enable **Settings → Pages → Deploy from branch (`main`)** on GitHub, or import the repo at [vercel.com](https://vercel.com) as a static site.
-3. Open your live site, click **Table QR Codes** in the footer, confirm your live domain URL, and print the generated Table 1, Table 2, Table 3… QR codes!
+- 📱 Responsive mobile-friendly design.
+- 🍕 Digital food menu with prices.
+- 🔍 Search food items.
+- 🥗 Food categories.
+- ⭐ Special offers and best-selling items.
+- 🛒 Add to Cart functionality.
+- ➕ Increase and decrease item quantities.
+- 💰 Automatic total price calculation.
+- 📲 Direct WhatsApp ordering.
+- 🌐 Multiple language options.
+- 📷 QR Code based menu access.
+- 🪑 Table number identification through QR links.
+
+🔄 How It Works
+
+1. Customer scans the restaurant QR code.
+2. The digital menu website opens.
+3. Customer browses available food items.
+4. Customer selects food and quantity.
+5. Selected items are added to the shopping cart.
+6. Customer clicks the Order on WhatsApp button.
+7. WhatsApp opens with the order details.
+8. Customer sends the order to the restaurant.
+
+🛠️ Technologies Used
+
+Technology| Purpose
+HTML5| Website structure
+CSS3| Styling and responsive design
+JavaScript| Interactive functionality
+WhatsApp| Direct order communication
+Git & GitHub| Version control
+GitHub Pages| Website hosting
+
+📲 WhatsApp Integration
+
+Restaurant WhatsApp Number: +91 7981779432
+
+Customers can send their selected food items, quantities, table number, and total amount directly to the restaurant through WhatsApp.
+
+📷 QR Code Ordering
+
+Each restaurant table can have a unique QR code.
+
+Example:
+
+- Table 1 – "?table=1"
+- Table 2 – "?table=2"
+- Table 3 – "?table=3"
+
+The website can identify the table number from the URL and include it in the WhatsApp order message.
+
+🚀 Installation and Setup
+
+Step 1: Clone the repository
+
+git clone https://github.com/apy439/restaurant.git
+
+Step 2: Open the project folder
+
+cd restaurant
+
+Step 3: Open in VS Code
+
+code .
+
+Step 4: Run the website
+
+Open "index.html" in your browser or use the VS Code Live Server extension.
+
+🌍 Deployment
+
+This project is hosted using GitHub Pages.
+
+Live Website:
+
+https://apy439.github.io/restaurant/
+
+🔮 Future Enhancements
+
+- Admin Dashboard.
+- Backend integration using Node.js and Express.js.
+- MongoDB database integration.
+- Real-time order management.
+- Customer order history.
+- Online payment integration.
+- Restaurant sales reports.
+- Food availability management.
+- Order status tracking.
+
+👨‍💻 Developer
+
+Developed by: Praveen Yadav
+
+B.Tech Student | Artificial Intelligence & Machine Learning
+
+GitHub: https://github.com/apy439
+
+---
+
+⭐ If you like this project, give the repository a star!
+
+Raju Dhaba – Scan. Select. Order. Enjoy! 🍽️
